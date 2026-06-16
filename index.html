@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign-Up Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main>
+
+        <!-- Left Section -->
+        <section class="left">
+
+            <div class="logo-section">
+                <div class="logo">
+                    <img src="code.png" alt="DevLog Logo">
+                </div>
+
+                <span class="brand-name">DevLog</span>
+            </div>
+
+            <div class="hero-content">
+
+                <h1>
+                    Your development journey,
+                    <span>documented.</span>
+                </h1>
+
+                <p>
+                    DevLog helps developers track progress, share insights,
+                    and build in public.
+                </p>
+
+            </div>
+
+            <div class="features">
+
+                <div class="feature">
+                    <h3>Publish development logs</h3>
+                    <p>Share updates, tutorials, and lessons learned.</p>
+                </div>
+
+                <div class="feature">
+                    <h3>Track project milestones</h3>
+                    <p>Break down goals and celebrate progress.</p>
+                </div>
+
+                <div class="feature">
+                    <h3>Build your developer portfolio</h3>
+                    <p>Showcase your work and grow your reputation.</p>
+                </div>
+
+                <div class="feature">
+                    <h3>Connect with fellow builders</h3>
+                    <p>Join a community that learns and builds together.</p>
+                </div>
+
+            </div>
+
+            <div class="git-diagram">
+                <img src="Git-branch-diagram.png" alt="Git branch diagram">
+            </div>
+
+        </section>
+
+        <!-- Right Section -->
+        <section class="right">
+
+            <div class="login-option">
+
+                <h2 class="form-title">
+                    Create your account
+                </h2>
+
+                <p class="form-subtitle">
+                    Join DevLog and start sharing your journey.
+                </p>
+
+                <div class="social-buttons">
+                    <button type="button">GitHub</button>
+                    <button type="button">Google</button>
+                </div>
+
+            </div>
+
+            <div class="divider">
+                <span>or</span>
+            </div>
+
+            <div class="form-container">
+
+                <form action="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank" method="post">
+
+                    <div class="name-group">
+
+                        <div class="input-group">
+                            <label for="fname">First name</label>
+                            <input
+                                type="text"
+                                id="fname"
+                                name="fname"
+                                placeholder="Amanda"
+                                autocomplete="given-name"
+                                required
+                                minlength="2"
+                                maxlength="30"
+                                pattern="[A-Za-z]+"
+                                title="First name should contain only letters">
+                        </div>
+
+                        <div class="input-group">
+                            <label for="lname">Last name</label>
+                            <input
+                                type="text"
+                                id="lname"
+                                name="lname"
+                                placeholder="Hayes"
+                                autocomplete="family-name"
+                                required
+                                minlength="2"
+                                maxlength="30"
+                                pattern="[A-Za-z]+"
+                                title="Last name should contain only letters">
+                        </div>
+
+                    </div>
+
+                    <div class="input-group">
+                        <label for="uname">Username</label>
+                        <input
+                            type="text"
+                            id="uname"
+                            name="uname"
+                            placeholder="amandahayes"
+                            autocomplete="username"
+                            required
+                            minlength="4"
+                            maxlength="20"
+                            pattern="[a-zA-Z0-9_]+"
+                            title="Username can contain letters, numbers and underscores only">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="email">Email</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="amandahayes@example.com"
+                            autocomplete="email"
+                            required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="pass">Password</label>
+                        <input
+                            type="password"
+                            id="pass"
+                            name="pass"
+                            placeholder="Create a strong password"
+                            autocomplete="new-password"
+                            required
+                            minlength="8"
+                            pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*\d).{8,}"
+                            title="Password must contain at least 8 characters, one uppercase letter, one lowercase letter and one number">
+                    </div>
+
+                    <button type="submit" class="create-account-btn">
+                        Create Account
+                    </button>
+
+                </form>
+
+                <p class="sign-in-text">
+                    Already have an account?
+                    <a href="#" class="signin-link">Sign in</a>
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
